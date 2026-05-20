@@ -1,0 +1,397 @@
+/* ===============================================================
+   media.css — Responsive styles for The UX Review Blog
+   Breakpoints: mobile ≤767px | tablet 768–991px | desktop ≥992px
+   =============================================================== */
+
+/* =====================================================================
+   NAVBAR
+   - Mobile + Tablet (≤991px): hamburger only → slide sidebar
+   - Desktop (≥992px): full nav links + subscribe btn
+   ===================================================================== */
+
+.desktop-nav,
+.desktop-subscribe-btn {
+  display: none;
+}
+
+.sidebar-btn {
+  display: flex;
+}
+
+@media screen and (min-width: 1200px) {
+  .container { max-width: 1200px; }
+  .nav-bar {max-width: 1200px;}
+}
+
+
+/* ── Desktop navbar ── */
+@media screen and (min-width: 1200px) {
+  .sidebar-btn {
+    display: none;
+  }
+
+  /* Same width as containers */
+  .nav-bar {
+    width: 85%;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 15px 25px;
+  }
+
+  .desktop-nav {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+
+  .nav-link {
+    font-size: 13px;
+    font-weight: 700;
+    color: #000;
+    text-decoration: none;
+    text-transform: uppercase;
+    padding: 4px 0;
+    transition: color 0.2s;
+  }
+
+  .nav-link:hover {
+    color: #ff6900;
+  }
+
+  .nav-dot {
+    width: 15px;
+    height: 15px;
+    margin-inline: 10px;
+    opacity: 0.6;
+  }
+
+  .desktop-subscribe-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #ffd15b;
+    color: #000;
+    border: 2px solid #000;
+    border-radius: 50px;
+    padding: 10px 22px;
+    font-size: 13px;
+    font-weight: 800;
+    text-transform: uppercase;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: box-shadow 0.2s, transform 0.2s;
+  }
+
+  .desktop-subscribe-btn:hover {
+    box-shadow: 1px 1px 0 #000;
+    transform: translate(2px, 2px);
+    color: #000;
+  }
+}
+
+/* Tablet: hamburger stays, no desktop nav */
+@media screen and (max-width: 991px) {
+  .nav-bar {
+    width: 90%;
+    margin: 0 5%;
+  }
+}
+
+/* ── Active nav link via :has + :target ── */
+html:has(#home:target) .nav-link[href="#home"],
+html:has(#latestArticles:target) .nav-link[href="#latestArticles"],
+html:has(#authers:target) .nav-link[href="#authers"],
+html:has(#community:target) .nav-link[href="#community"] {
+  color: #ff6900;
+}
+
+/* =====================================================================
+   HERO SECTION
+   ===================================================================== */
+
+@media screen and (max-width: 576px) {
+  .sm-1 { width: 100%; }
+  .hero-title span { font-size: 42px; }
+}
+@media screen and (max-width: 768px) {
+  .hero-img { transform: rotate(0deg); }
+  
+}
+
+@media screen and (min-width: 577px) {
+  .hero-title span { font-size: 80px; }
+  .trending-badge { font-size: 14px; }
+  /* .hero-img { transform: rotate(0deg); } */
+  .hero-desc { font-size: 24px; }
+  .hero-buttons span{font-size: 22px;}
+  .hero-img::before{font-size: 16px;}
+  .nav-logo a{font-size: 30px;}
+  .hero-buttons .btn {padding-inline: 30px;}
+}
+
+@media screen and (min-width: 769px) and (max-width: 991px) {
+  .md-1 { width: 100%; }
+  .md-2 { width: calc(50% - 20px); }
+  .md-3 { width: calc(100% / 3 - 20px); }
+  .md-4 { width: calc(25% - 20px); }
+  .md-5 { width: calc(20% - 20px); }
+  .hero-title span { font-size: 55px; }
+  .hero-desc { font-size: 18px; }
+  .hero-buttons .sm-logo{
+    width: 40px;
+    height: 40px;
+  }
+}
+
+@media screen and (min-width: 992px) {
+  .l-1 { width: 100%; }
+  .l-2 { width: calc(50% - 20px); }
+  .l-3 { width: calc(100% / 3 - 20px); }
+  .l-4 { width: calc(25% - 20px); }
+  .l-5 { width: calc(20% - 20px); }
+  .container { width: 85%;}
+  .trending-badge { font-size: 14px; }
+  .btn { font-size: 18px; width: fit-content; }
+  .hero-desc { font-size: 22px; }
+  .hero-title span { font-size: 70px; line-height: 1; }
+  .hero-content { gap: 40px; }
+  .hero-title { gap: 20px; }
+  .hero-img:hover {
+    transform: translate(-3px, -3px) rotate(2deg);
+  }
+}
+
+@media screen and (min-width: 1200px) {
+  .hero-title span { font-size: 85px; }
+  .hero-img:hover {
+    transform: translate(-3px, -3px) rotate(2deg);
+  }
+}
+
+/* =====================================================================
+   LATEST ARTICLES
+   ===================================================================== */
+
+.fresh-badge {
+  background-color: #000;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 800;
+  text-transform: uppercase;
+  padding: 10px 18px;
+  border: 2px solid #000;
+  box-shadow: 4px 4px 0 #555;
+  white-space: nowrap;
+}
+
+/* ── Desktop layout ── */
+@media screen and (min-width: 992px) {
+  .latest-articles .container {
+    flex-direction: row;
+    flex-wrap: nowrap;
+    gap: 30px;
+  }
+
+  .articles-row{
+    width: 70%;
+  }
+
+  .all-articles .article {
+    width: 100%;
+    padding: 40px;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    gap: 20px;
+  }
+
+  .article-subject-badge{
+    font-size: 12px;
+    font-weight: 600;
+  }
+  .article-desc{gap: 20px;}
+  .article-desc h3{font-size: 24px;}
+  .article-desc p{font-size: 20px;}
+  .article-reacts{
+    flex-direction: row;
+    justify-content: space-between;
+  }
+
+  .article-reacts .react{
+    width: fit-content;
+    display: flex;
+    align-items: center;
+  }
+  .article-reacts .sm-logo{
+    width: 20px;
+    height: 20px;
+    margin-right: 10px;
+  }
+  .article-reacts span{font-size: 14px;}
+
+  .trend-category-container{
+    width: 30%;
+  }
+  .trend-category {
+    width: 100%;
+    position: sticky;
+    align-self: stretch;
+    top: 80px;
+  }
+
+  .article-img {
+    width: 170px;
+    min-width: 170px;
+    height: 130px;
+  }
+
+  .trends-now h3{font-size: 30px;}
+  .trends-now span{font-size: 40px;}
+  .trends-now h4{font-size: 19px;}
+  .trends-now p{font-size: 14px;}
+  .trend{
+    gap: 20px;
+  }
+  .categories h3{font-size: 30px;}
+  .categories div{font-size: 16px;font-weight: 600;}
+
+}
+
+/* ── Mobile: stack ── */
+@media screen and (max-width: 576px) {
+  .fresh-badge{display: none;}
+}
+
+/* ── Tablet ── */
+@media screen and (min-width: 577px) and (max-width: 991px) {
+  .latest-articles .container {
+    flex-direction: column;
+  }
+  .article-img::before{font-size: 14px;}
+  .all-articles { width: 100%; }
+
+  .article-img {
+    width: 160px;
+    min-width: 160px;
+    min-height: 140px;
+  }
+  .article-subject-badge{font-size: 14px; font-weight: 600;}
+  .article-desc h3{font-size: 24px; font-weight: 700;}
+  .article-desc p{font-size: 18px; font-weight: 400;}
+
+  .article-reacts{
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+  .article-reacts .react{
+    width: calc(50% - 10px);
+    display: flex;
+    align-items: center;
+  }
+  .article-reacts .sm-logo{
+    width: 20px;
+    height: 20px;
+    margin-right: 10px;
+  }
+  .article-reacts span{font-size: 14px;}
+  .trend-category {
+    width: 100%;
+    gap: 20px;
+  }
+}
+
+/* =====================================================================
+   AUTHORS SECTION
+   ===================================================================== */
+
+@media screen and (max-width: 576px) {
+  .all-authers { flex-direction: column; }
+  .auther-card { width: 100%; }
+}
+
+@media screen and (min-width: 768px) and (max-width: 991px) {
+  .all-authers {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+  }
+  .auther-card {
+    width: calc(50% - 20px);
+  }
+
+}
+
+@media screen and (min-width: 992px) {
+  .all-authers {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+  }
+  .auther-card {
+    width: calc(100% / 3 - 20px);
+    min-width: 220px;
+  }
+}
+
+/* =====================================================================
+   COMMUNITY SECTION
+   ===================================================================== */
+
+.community-row { width: 100%; }
+.community-row { flex-direction: column; }
+
+@media screen and (max-width: 767px) {
+  .community-row .join-left,
+  .community-row .rebels { width: 100%; }
+  .join-left .btn { width: 100%; font-size: 15px; padding: 14px 16px; }
+  .rebels { padding: 20px; }
+}
+
+@media screen and (min-width: 768px) {
+  .community-row .join-left { flex: 1.3; min-width: 0; }
+  .community-row .rebels { flex: 1; min-width: 260px; }
+}
+
+@media screen and (min-width: 992px) {
+  .community-row {
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-items: flex-start;
+  }
+  .community .container { flex-direction: column; }
+}
+
+/* =====================================================================
+   FOOTER SECTION
+   ===================================================================== */
+
+@media screen and (max-width: 576px) {
+  .footer-main { flex-direction: column; gap: 30px; }
+  .footer-head, .footer-categoriesc, .newsletter { width: 100%; }
+  .footer-input, .footer-btn { width: 100%; }
+  .footer-privacy { align-items: center; text-align: center; }
+  .term-links { flex-wrap: wrap; gap: 10px; justify-content: center; }
+}
+
+@media screen and (min-width: 768px) and (max-width: 991px) {
+  .footer-main { flex-direction: row; flex-wrap: wrap; gap: 30px; }
+  .footer-head { width: 100%; }
+  .footer-categoriesc { width: calc(50% - 15px); }
+  .newsletter { width: calc(50% - 15px); }
+  .footer-input, .footer-btn { width: 100%; }
+}
+
+@media screen and (min-width: 992px) {
+  .footer-main {
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-items: flex-start;
+    gap: 50px;
+  }
+  .footer-head { flex: 2; }
+  .footer-categoriesc { flex: 1; margin-top: 0; }
+  .newsletter { flex: 2; }
+  .footer-input { width: 100%; }
+  .footer-privacy { flex-direction: row; justify-content: space-between; align-items: center; }
+  .term-links { gap: 30px; }
+}

@@ -1,0 +1,679 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The UX Review Blog</title>
+    <link rel="stylesheet" href="css/my-liberary.css" />
+    <link rel="stylesheet" href="css/index.css" />
+    <link rel="stylesheet" href="css/media.css" />
+  </head>
+  <body class="flex wrap column align-items-center">
+    <input id="toogle-list" name="toogle-list" type="checkbox" />
+
+    <!-- Navbar -->
+    <div class="nav-bar">
+      <div class="nav-logo">
+        <a href="#home" class="font-24 fontw-800 color-black">
+          The UX <span class="color-orange">Review</span>
+        </a>
+      </div>
+      <!-- Desktop nav links (hidden on mobile) -->
+      <div class="desktop-nav flex center-center gap-2">
+        <a href="#home" class="nav-link fontw-700 font-14 color-black">HOME</a>
+        <div class="nav-dot">
+          <img src="images/icons/star-solid-full.png" alt="" />
+        </div>
+        <a href="#latestArticles" class="nav-link fontw-700 font-14 color-black"
+          >LATEST ARTICLES</a
+        >
+        <div class="nav-dot">
+          <img src="images/icons/star-solid-full.png" alt="" />
+        </div>
+        <a href="#authers" class="nav-link fontw-700 font-14 color-black"
+          >AUTHORS</a
+        >
+        <div class="nav-dot">
+          <img src="images/icons/star-solid-full.png" alt="" />
+        </div>
+        <a href="#community" class="nav-link fontw-700 font-14 color-black"
+          >COMMUNITY</a
+        >
+      </div>
+      <!-- Desktop subscribe button (hidden on mobile) -->
+      <a href="#community" class="desktop-subscribe-btn fontw-800 font-14"
+        >SUBSCRIBE NOW</a
+      >
+      <!-- Mobile hamburger (hidden on desktop) -->
+      <div class="sidebar-btn flex align-items-center justify-space-between">
+        <label class="sidebar-label" for="toogle-list"><span></span></label>
+      </div>
+    </div>
+
+    <!-- Sidebar Container -->
+    <div class="sidebar-container">
+      <label class="overlay" for="toogle-list"></label>
+      <div class="sidebar-list justify-content-start gap-1">
+        <div class="list-head">
+          <span>MENU</span>
+          <label for="toogle-list">&#x2715;</label>
+        </div>
+        <div class="links-container">
+          <ul class="nav-links">
+            <li><a href="#home">HOME</a></li>
+            <li><a href="#latestArticles">LATEST ARTICLES</a></li>
+            <li><a href="#authers">AUTHORS</a></li>
+            <li><a href="#community">COMMUNITY</a></li>
+          </ul>
+        </div>
+        <a href="#community" class="flex center-center">
+          <button type="button" class="subscribe-btn flex center-center">
+            <label for="toogle-list" class="flex gap-1 center-center">
+              <div class="sm-logo">
+                <img src="images/icons/rocket-black-solid-full.png" alt="" />
+              </div>
+              SUBSCRIBE NOW
+            </label>
+          </button>
+        </a>
+      </div>
+    </div>
+
+    <!-- Hero Section -->
+    <div class="hero section flex justify-content-center" id="home">
+      <div
+        class="container flex wrap gap-4 justify-content-center align-items-center"
+      >
+        <div class="hero-content flex column gap-2 w-100 l-2 md-2 sm-1">
+          <div
+            class="trending-badge flex justify-content-center align-items-center"
+          >
+            TRENDING NOW
+          </div>
+          <h1 class="hero-title flex column">
+            <span class="color-black text-shadow font-55 fontw-900"
+              >BRUTAL</span
+            >
+            <span class="color-red text-shadow font-55 fontw-900"
+              >THOUGHTS</span
+            >
+            <span class="color-blue text-shadow font-50 fontw-900"
+              >BOLD IDEAS</span
+            >
+          </h1>
+          <div class="hero-desc box-shadow font-18 fontw-500">
+            Raw, unfiltered content about tech, design, and culture. No
+            sugar-coating, just pure truth that hits different.
+          </div>
+          <div class="hero-buttons flex  gap-1">
+            <button
+              class="btn btn-primary flex justify-content-center align-items-center gap-05"
+            >
+              <div class="sm-logo">
+                <img src="images/icons/rocket-solid-full.png" alt="" />
+              </div>
+              <span>START READING</span>
+            </button>
+            <button
+              class="btn btn-secondary flex justify-content-center align-items-center gap-05"
+            >
+              <div class="sm-logo">
+                <img src="images/icons/play-solid-full.png" alt="" />
+              </div>
+              <span>WATCH INTRO</span>
+            </button>
+          </div>
+        </div>
+        <div class="hero-img-container flex center-center l-2 md-2 sm-1">
+          <div class="hero-img fontw-600">
+            <img src="images/hero-img.png" alt="" />
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Latest Articles -->
+    <div
+      class="latest-articles section flex justify-content-center"
+      id="latestArticles"
+    >
+      <div class="container flex column gap-4 ">
+        <!-- ROW 2: Articles + Sidebar taking full width -->
+        <div class="articles-row flex wrap gap-4 w-100 align-items-start">
+          <!-- ROW 1: Heading + badge in same row -->
+          <div
+            class="articles-heading-row flex align-items-center justify-space-between w-100 flex-wrap gap-2"
+          >
+            <h2 class="align-self-start font-36 fontw-800">LATEST ARTICLES</h2>
+            <div class="fresh-badge flex align-items-center gap-05">
+              🔥 FRESH CONTENT
+            </div>
+          </div>
+
+          <div class="all-articles flex align-items-center column gap-3">
+            <div class="article article-1 bg-white flex wrap gap-1">
+              <div
+                class="article-img user-engagement align-self-start justify-self-start"
+              >
+                <img src="images/user-engagement-2.jpg" alt="user-engagement" />
+              </div>
+              <div class="article-desc flex column gap-1">
+                <div class="article-subject-badge bg-yellow-badge">TECH</div>
+                <h3>Why Your Website Needs More Edge</h3>
+                <p class="font-13 fontw-400 line-16">
+                  Exploring the psychological impact of bold, unapologetic
+                  design choices on user engagement and brand perception in the
+                  digital age.
+                </p>
+                <div class="article-reacts flex column">
+                  <div class="article-auther react">
+                    <div class="sm-logo">
+                      <img
+                        src="images/icons/user-solid-full.png"
+                        alt="User icon"
+                      />
+                    </div>
+                    <span>BY ALEX BRUTAL</span>
+                  </div>
+                  <div class="react article-date">
+                    <div class="sm-logo">
+                      <img
+                        src="images/icons/calendar-solid-full.png"
+                        alt="Calender icon"
+                      />
+                    </div>
+                    <span>JAN 8, 2025</span>
+                  </div>
+                  <div class="react article-duration">
+                    <div class="sm-logo">
+                      <img
+                        src="images/icons/clock-solid-full.png"
+                        alt="Clock icon"
+                      />
+                    </div>
+                    <span>5 MIN READ</span>
+                  </div>
+                  <div class="react article-love">
+                    <div class="sm-logo">
+                      <img
+                        src="images/icons/heart-solid-full-red.png"
+                        alt="Heart icon"
+                      />
+                    </div>
+                    <span class="color-red">127</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="article article-2 bg-white flex wrap gap-1">
+              <div
+                class="article-img guide-to-typography align-self-start justify-self-start"
+              >
+                <img
+                  src="images/guide-to-typography.avif"
+                  alt="guide-to-typography"
+                />
+              </div>
+              <div class="article-desc flex column gap-1">
+                <div class="article-subject-badge bg-green-badge">DESIGN</div>
+                <h3>Typography That Screams</h3>
+                <p class="font-13 fontw-400 line-16">
+                  How to choose and implement bold typography that commands
+                  attention without sacrificing readability or user experience.
+                </p>
+                <div class="article-reacts flex column">
+                  <div class="react article-auther">
+                    <div class="sm-logo">
+                      <img
+                        src="images/icons/user-solid-full.png"
+                        alt="User icon"
+                      />
+                    </div>
+                    <span>BY Arnold Reeve</span>
+                  </div>
+                  <div class="react article-date">
+                    <div class="sm-logo">
+                      <img
+                        src="images/icons/calendar-solid-full.png"
+                        alt="Calender icon"
+                      />
+                    </div>
+                    <span>JAN 6, 2025</span>
+                  </div>
+                  <div class="react article-duration">
+                    <div class="sm-logo">
+                      <img
+                        src="images/icons/clock-solid-full.png"
+                        alt="Clock icon"
+                      />
+                    </div>
+                    <span>7 MIN READ</span>
+                  </div>
+                  <div class="react article-love">
+                    <div class="sm-logo">
+                      <img
+                        src="images/icons/heart-solid-full-red.png"
+                        alt="Heart icon"
+                      />
+                    </div>
+                    <span class="color-red">89</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="article article-3 bg-white flex wrap gap-1">
+              <div
+                class="article-img anti-instagram align-self-start justify-self-start"
+              >
+                <img src="images/anti-instagram.jpg" alt="anti-instagram" />
+              </div>
+              <div class="article-desc flex column gap-1">
+                <div class="article-subject-badge bg-red-badge">CULTURE</div>
+                <h3>The Anti-Instagram Movement</h3>
+                <p class="font-13 fontw-400 line-16">
+                  Young creators are abandoning polished feeds for raw,
+                  authentic content that celebrates imperfection and real human
+                  connection.
+                </p>
+                <div class="article-reacts flex column">
+                  <div class="react article-auther">
+                    <div class="sm-logo">
+                      <img
+                        src="images/icons/user-solid-full.png"
+                        alt="User icon"
+                      />
+                    </div>
+                    <span>BY MIKE EDGE</span>
+                  </div>
+                  <div class="react article-date">
+                    <div class="sm-logo">
+                      <img
+                        src="images/icons/calendar-solid-full.png"
+                        alt="Calender icon"
+                      />
+                    </div>
+                    <span>JAN 4, 2025</span>
+                  </div>
+                  <div class="react article-duration">
+                    <div class="sm-logo">
+                      <img
+                        src="images/icons/clock-solid-full.png"
+                        alt="Clock icon"
+                      />
+                    </div>
+                    <span>4 MIN READ</span>
+                  </div>
+                  <div class="react article-love">
+                    <div class="sm-logo">
+                      <img
+                        src="images/icons/heart-solid-full-red.png"
+                        alt="Heart icon"
+                      />
+                    </div>
+                    <span class="color-red">203</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <button
+              class="btn btn-primary flex align-items-center justify-content-center gap-05"
+            >
+              <span class="font-24 fontw-400">+</span> LOAD MORE ARTICLES
+            </button>
+          </div>
+        </div>
+        <div class="trend-category-container justify-content-center">
+          <div class="trend-category flex column gap-3">
+            <div class="trends-now bg-white flex column gap-2">
+              <h3 class="font-22 fontw-900">TRENDING NOW</h3>
+              <div class="trend trend-1 flex align-items-center gap-1">
+                <span class="font-30 fontw-800 color-red">01</span>
+                <div class="trend-desc flex column gap-05">
+                  <h4 class="font-14">The Death of Minimalism</h4>
+                  <p class="font-10 color-gray">12.5K reads • 🔥 Trending</p>
+                </div>
+              </div>
+              <div class="trend trend-2 flex align-items-center gap-1">
+                <span class="font-30 fontw-800 color-blue">02</span>
+                <div class="trend-desc flex column gap-05">
+                  <h4 class="font-14">Chaos as a Design System</h4>
+                  <p class="font-10 color-gray">8.2K reads • ⚡ Rising</p>
+                </div>
+              </div>
+              <div class="trend trend-3 flex align-items-center gap-1">
+                <span class="font-30 fontw-800 color-burble">03</span>
+                <div class="trend-desc flex column gap-05">
+                  <h4 class="font-14">Digital Rebellion</h4>
+                  <p class="font-10 color-gray">6.7K reads • 💥 Hot</p>
+                </div>
+              </div>
+            </div>
+            <div class="categories bg-white flex column gap-1">
+              <h3 class="font-22 fontw-900">CATEGORIES</h3>
+              <div class="category cat-tech font-12 fontw-800">TECH (24)</div>
+              <div class="category cat-design font-12 fontw-800">DESIGN (18)</div>
+              <div class="category cat-culture font-12 fontw-800">
+                CULTURE (15)
+              </div>
+              <div class="category cat-opinion font-12 fontw-800">
+                OPINION (12)
+              </div>
+              <div class="category cat-tutorials font-12 fontw-800">
+                TUTORIALS (9)
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- MEET THE AUTHORS -->
+    <div class="authers section flex justify-content-center" id="authers">
+      <div class="container flex wrap column gap-4 justify-items-center">
+        <div class="section-head flex column gap-1">
+          <h2 class="font-36 fontw-900 line-10">MEET THE AUTHORS</h2>
+          <p class="font-14 fontw-600">The rebels behind the brutal truth</p>
+        </div>
+        <div class="all-authers flex column gap-3">
+          <div
+            class="auther-card auther-1 flex column gap-1 align-items-center justify-content-center"
+          >
+            <div class="auther-img">
+              <img src="images/avatar-1.jpg" alt="" />
+            </div>
+            <div class="auther-details center flex column gap-05">
+              <h3 class="font-24 fontw-900">ALEX BRUTAL</h3>
+              <p class="color-gray font-12 fontw-700">
+                Tech Critic & Design Rebel
+              </p>
+            </div>
+            <div class="auther-desc line-16 font-12 fontw-400">
+              Destroying conventional wisdom one article at a time. 10+ years
+              fighting the good fight against boring design and corporate BS.
+            </div>
+            <div
+              class="auther-media flex align-items-center justify-content-center gap-1"
+            >
+              <div class="media twiter flex center-center">
+                <img
+                  src="images/icons/twitter-brands-solid-full.png"
+                  alt="Twiter"
+                />
+              </div>
+              <div class="media linkedin flex center-center">
+                <img
+                  src="images/icons/linkedin-brands-solid-full.png"
+                  alt="Linkedin"
+                />
+              </div>
+              <div class="media insta flex center-center">
+                <img
+                  src="images/icons/instagram-brands-solid-full.png"
+                  alt="Instagram"
+                />
+              </div>
+            </div>
+          </div>
+          <div
+            class="auther-card auther-2 flex column gap-2 align-items-center justify-content-center"
+          >
+            <div class="auther-img">
+              <img src="images/avatar-2.jpg" alt="" />
+            </div>
+            <div class="auther-details center flex column gap-1">
+              <h3 class="font-24 fontw-900">Arnold Reeve</h3>
+              <p class="color-gray font-12 fontw-700">
+                UX Anarchist & Visual Provocateur
+              </p>
+            </div>
+            <div class="auther-desc line-16 font-12 fontw-400">
+              Challenging design norms and creating chaos that actually works.
+              Former corporate designer turned rebel with a cause.
+            </div>
+            <div
+              class="auther-media flex align-items-center justify-content-center gap-1"
+            >
+              <div class="media twiter flex center-center">
+                <img
+                  src="images/icons/twitter-brands-solid-full.png"
+                  alt="Twiter"
+                />
+              </div>
+              <div class="media linkedin flex center-center">
+                <img
+                  src="images/icons/linkedin-brands-solid-full.png"
+                  alt="Linkedin"
+                />
+              </div>
+              <div class="media insta flex center-center">
+                <img
+                  src="images/icons/instagram-brands-solid-full.png"
+                  alt="Instagram"
+                />
+              </div>
+            </div>
+          </div>
+          <div
+            class="auther-card auther-3 flex column gap-2 align-items-center justify-content-center"
+          >
+            <div class="auther-img">
+              <img src="images/avatar-3.jpg" alt="" />
+            </div>
+            <div class="auther-details center flex column gap-1">
+              <h3 class="font-24 fontw-900">MIKE EDGE</h3>
+              <p class="color-gray font-12 fontw-700">
+                Cultural Critic & Trend Destroyer
+              </p>
+            </div>
+            <div class="auther-desc line-16 font-12 fontw-400">
+              Dissecting digital culture and exposing the truth behind viral
+              trends. No filter, just facts that cut through the noise.
+            </div>
+            <div
+              class="auther-media flex align-items-center justify-content-center gap-1"
+            >
+              <div class="media twiter flex center-center">
+                <img
+                  src="images/icons/twitter-brands-solid-full.png"
+                  alt="Twiter"
+                />
+              </div>
+              <div class="media linkedin flex center-center">
+                <img
+                  src="images/icons/linkedin-brands-solid-full.png"
+                  alt="Linkedin"
+                />
+              </div>
+              <div class="media insta flex center-center">
+                <img
+                  src="images/icons/instagram-brands-solid-full.png"
+                  alt="Instagram"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Community Section -->
+    <div class="community section flex justify-content-center" id="community">
+      <div class="container flex wrap column gap-4 justify-items-center">
+        <!-- ROW 1: Heading alone -->
+        <div class="section-head flex column gap-1 w-100">
+          <h2 class="font-36 fontw-900 line-10">JOIN THE REBELLION</h2>
+          <p class="font-14 fontw-600">
+            Where rebels gather to change the digital world
+          </p>
+        </div>
+
+        <!-- ROW 2: Join + Rebels taking full width -->
+        <div class="community-row flex wrap gap-4 w-100 align-items-start">
+          <div class="join-left flex column gap-3">
+            <h3 class="font-28 fontw-900 line-10">
+              BECOME PART OF SOMETHING BIGGER
+            </h3>
+            <p class="community-desc fontw-600 font-16">
+              Join thousands of designers, developers, and digital rebels who
+              are tired of the same old boring content. Our community is where
+              raw ideas meet bold execution and real change happens.
+            </p>
+            <div class="all-pros flex column gap-2">
+              <div class="pro flex wrap align-items-center gap-1">
+                <div class="pro-logo check flex center-center">
+                  <img src="images/icons/check-solid-full.png" alt="Check" />
+                </div>
+                <p>Weekly brutal insights newsletter with exclusive content</p>
+              </div>
+              <div class="pro flex wrap align-items-center gap-1">
+                <div class="pro-logo discord flex center-center">
+                  <img
+                    src="images/icons/discord-brands-solid-full.png"
+                    alt="Discord"
+                  />
+                </div>
+                <p>
+                  Exclusive community Discord access for real-time discussions
+                </p>
+              </div>
+              <div class="pro flex wrap align-items-center gap-1">
+                <div class="pro-logo star flex center-center">
+                  <img
+                    src="images/icons/star-solid-full-white.png"
+                    alt="Star"
+                  />
+                </div>
+                <p>Early access to new articles before they go public</p>
+              </div>
+              <div class="pro flex wrap align-items-center gap-1">
+                <div class="pro-logo pen flex center-center">
+                  <img src="images/icons/pen-solid-full.png" alt="Pen" />
+                </div>
+                <p>Submit your own brutal takes and get featured</p>
+              </div>
+            </div>
+            <button
+              class="btn btn-primary flex align-items-center justify-content-center gap-05"
+            >
+              <div class="sm-logo">
+                <img src="images/icons/rocket-solid-full.png" alt="" />
+              </div>
+              JOIN NOW - IT'S FREE
+            </button>
+          </div>
+
+          <div class="rebels flex column gap-3">
+            <h3 class="font-28 fontw-900">WHAT REBELS ARE SAYING</h3>
+            <div class="rebel rebel-1 flex column gap-2">
+              <p class="font-14 fontw-600 line-16">
+                "Finally, a blog that tells it like it is. No corporate BS, just
+                pure truth about what's really happening in tech. This is the
+                wake-up call our industry needed."
+              </p>
+              <div class="rebel-details flex align-items-center gap-1">
+                <div class="rebel-img">
+                  <img src="images/avatar-4.avif" alt="" />
+                </div>
+                <div class="rebel-name flex column">
+                  <h4 class="font-14 fontw-800">Mark T.</h4>
+                  <p class="color-gray font-10 fontw-600">
+                    Senior Designer at Meta
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="rebel rebel-2 flex column gap-2">
+              <p class="font-14 fontw-600 line-16">
+                "The UX Review changed how I think about design. It's raw,
+                honest, and exactly what our industry needs. Every article
+                challenges my assumptions."
+              </p>
+              <div class="rebel-details flex align-items-center gap-1">
+                <div class="rebel-img">
+                  <img src="images/avatar-5.jpg" alt="" />
+                </div>
+                <div class="rebel-name flex column">
+                  <h4 class="font-14 fontw-800">ALEX M.</h4>
+                  <p class="color-gray font-10 fontw-600">
+                    Lead Developer at Stripe
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="rebel rebel-3 flex column gap-2">
+              <p class="font-14 fontw-600 line-16">
+                "The most authentic voice in digital culture. Every article
+                challenges my assumptions and makes me think differently about
+                the work I do."
+              </p>
+              <div class="rebel-details flex align-items-center gap-1">
+                <div class="rebel-img">
+                  <img src="images/avatar-6.avif" alt="" />
+                </div>
+                <div class="rebel-name flex column">
+                  <h4 class="font-14 fontw-800">James K.</h4>
+                  <p class="color-gray font-10 fontw-600">
+                    Creative Director at Adobe
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <div class="foot-section section flex justify-content-center color-white">
+      <div class="container flex wrap column gap-4 justify-items-center">
+        <div class="footer-main flex column gap-4 justify-items-center">
+          <div class="footer-head flex column gap-3 justify-items-center">
+            <div class="footer-logo flex gap-1 justify-items-center">
+              <div class="footer-img flex center-center">
+                <img src="images/icons/pen-nib-solid-full.png" alt="Pen" />
+              </div>
+              <h3 class="flex center-center">THE UX REVIEW</h3>
+            </div>
+            <p class="font-14 line-16">
+              Raw, unfiltered thoughts on tech, design, and digital culture. No
+              compromise, no corporate speak, just brutal truth that matters.
+            </p>
+          </div>
+          <div class="footer-categoriesc flex column gap-1">
+            <h3 class="fontw-900">CATEGORIES</h3>
+            <a href="#home">TECH</a>
+            <a href="#home">DESIGN</a>
+            <a href="#home">CULTURE</a>
+            <a href="#home">OPINION</a>
+            <a href="#home">TUTORIALS</a>
+          </div>
+          <div class="newsletter flex column justify-items-center gap-2">
+            <h3 class="fontw-900">NEWSLETTER</h3>
+            <p class="font-14 line-16">
+              Get brutal insights delivered weekly. No spam, just truth that
+              cuts through the noise.
+            </p>
+            <input
+              class="footer-input fontw-800 color-white"
+              type="text"
+              placeholder="YOUR EMAIL ADDRESS"
+            />
+            <button class="footer-btn fontw-800" type="button">
+              SUBSCRIBE
+            </button>
+          </div>
+        </div>
+        <div class="footer-privacy flex column justify-items-start gap-1">
+          <p class="font-13 fontw-600">
+            © 2025 The UX Review. ALL RIGHTS RESERVED. STAY BRUTAL.
+          </p>
+          <div class="term-links flex justify-space-evenly font-12 fontw-600">
+            <a href="#">PRIVACY POLICY</a>
+            <a href="#">TERMS OF USE</a>
+            <a href="#">COOKIE POLICY</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
